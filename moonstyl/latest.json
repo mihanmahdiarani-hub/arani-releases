@@ -1,12 +1,12 @@
 {
-  "versionName": "2.14.92",
-  "versionCode": 240,
-  "apkUrl": "https://raw.githubusercontent.com/mihanmahdiarani-hub/arani-releases/main/moonstyl/MonSty-Android-v2.14.92.apk",
-  "sha256": "9f36373e4ba37712d4b14f36268dc13e45b95628e5eea5587680430140bc2f02",
+  "versionName": "2.14.93",
+  "versionCode": 241,
+  "apkUrl": "https://raw.githubusercontent.com/mihanmahdiarani-hub/arani-releases/main/moonstyl/MonSty-Android-v2.14.93.apk",
+  "sha256": "0483eb8b9bfb8e58c2859cd578c7e385802f2c1760b1032c2620151ad48684c3",
   "mandatory": false,
-  "version": "2.14.92",
-  "apk_url": "https://raw.githubusercontent.com/mihanmahdiarani-hub/arani-releases/main/moonstyl/MonSty-Android-v2.14.92.apk",
-  "size": 7397119,
+  "version": "2.14.93",
+  "apk_url": "https://raw.githubusercontent.com/mihanmahdiarani-hub/arani-releases/main/moonstyl/MonSty-Android-v2.14.93.apk",
+  "size": 7398435,
   "source": "github-mirror",
-  "notes": "مون‌استایل 2.14.92؛ بازیابی امن پاسخ ناقص Google Apps Script و ثبت قبلی، نصب با تأیید کاربر."
+  "notes": "مون استایل 2.14.93؛ اصلاح ثبت کالای موجود و عکس آن؛ نصب فقط پس از تأیید کاربر."
 }
