@@ -1,12 +1,12 @@
 {
-  "versionName": "2.14.94",
-  "versionCode": 242,
-  "apkUrl": "https://raw.githubusercontent.com/mihanmahdiarani-hub/arani-releases/main/moonstyl/MonSty-Android-v2.14.94.apk",
-  "sha256": "67c9542eac5b43b69e372a28b5f0ebc82ddd1d670787e48c734dc565a4e537bc",
+  "versionName": "2.14.95",
+  "versionCode": 243,
+  "apkUrl": "https://raw.githubusercontent.com/mihanmahdiarani-hub/arani-releases/main/moonstyl/MonSty-Android-v2.14.95.apk",
+  "sha256": "f0b1201b64e6ec0be591a95515799ff7342118ecd723478cc05869b816f2d912",
   "mandatory": false,
-  "version": "2.14.94",
-  "apk_url": "https://raw.githubusercontent.com/mihanmahdiarani-hub/arani-releases/main/moonstyl/MonSty-Android-v2.14.94.apk",
-  "size": 7400467,
+  "version": "2.14.95",
+  "apk_url": "https://raw.githubusercontent.com/mihanmahdiarani-hub/arani-releases/main/moonstyl/MonSty-Android-v2.14.95.apk",
+  "size": 7401067,
   "source": "github-mirror",
-  "notes": "مون استایل 2.14.94؛ اصلاح ثبت کالای موجود و عکس آن؛ نصب فقط پس از تأیید کاربر."
+  "notes": "مون استایل 2.14.95؛ اصلاح ثبت کالای موجود و عکس آن؛ نصب فقط پس از تأیید کاربر."
 }
